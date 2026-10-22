@@ -1,0 +1,6 @@
+parallel_min_max
+process_memory
+parallel_sum
+zombie
+*.o
+*.txt
