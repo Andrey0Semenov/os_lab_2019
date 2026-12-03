@@ -16,8 +16,10 @@ int main(int argc, char *argv[]) {
   int nread;
   char buf[BUFSIZE];
   struct sockaddr_in servaddr;
+
+  // Ожидаем IP и порт
   if (argc < 3) {
-    printf("Too few arguments \n");
+    printf("Usage: %s <IP> <port>\n", argv[0]);
     exit(1);
   }
 
